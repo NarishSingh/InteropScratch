@@ -18,8 +18,7 @@
 
 // Initialize a Fibonacci relation sequence such that F(0) = a, F(1) = b.
 // This function must be called before any other function.
-extern "C" MATHLIBRARY_API void fibonacci_init(
-  const unsigned long long a, const unsigned long long b);
+extern "C" MATHLIBRARY_API void fibonacci_init(const unsigned long long a, const unsigned long long b);
 
 // Produce the next value in the sequence.
 // Returns true on success and updates current value and index;
