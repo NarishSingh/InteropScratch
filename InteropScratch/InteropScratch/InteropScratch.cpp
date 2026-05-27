@@ -1,13 +1,20 @@
-// InteropScratch.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
-
+// InteropScratch.cpp : Client app for MathLibrary DLL.
+// #include "pch.h" Uncomment for Visual Studio 2017 and earlier
 #include <iostream>
+#include "MathLibrary.h"
 
 int main()
 {
-    std::cout << "-MAIN-" << std::endl;
+	// Initialize a Fibonacci relation sequence.
+	fibonacci_init(1, 1);
 
+	// Write out the sequence values until overflow.
+	do {
+		std::cout << fibonacci_index() << ": " << fibonacci_current() << std::endl;
+	} while (fibonacci_next());
 
+	// Report count of values written before overflow.
+	std::cout << fibonacci_index() + 1 << " Fibonacci seq. values fit in an unsigned 64-bit integer." << std::endl;
 
-    return 0;
+	return 0;
 }
