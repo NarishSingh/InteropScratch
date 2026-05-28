@@ -1,8 +1,9 @@
 // MathLibrary.cpp : Defines the exported functions for the DLL.
 #include "pch.h" // use stdafx.h in Visual Studio 2017 and earlier
+#include "MathLibrary.h"
+
 #include <utility>
 #include <limits.h>
-#include "MathLibrary.h"
 
 // DLL internal state variables:
 static unsigned long long previous_;  // Previous value, if any

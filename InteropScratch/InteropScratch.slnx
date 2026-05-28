@@ -3,6 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="InteropScratch/InteropScratch.vcxproj" />
-  <Project Path="NsDev/NsDev.vcxproj" />
+  <Project Path="Client/Client.vcxproj" Id="06be6495-0645-4627-a1c3-681f4b071f8d" />
+  <Project Path="NsDev/NsDev.vcxproj" Id="82008dca-552d-46f7-a5e0-dae943b5b75d" />
 </Solution>
