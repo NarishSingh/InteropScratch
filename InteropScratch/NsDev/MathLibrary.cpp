@@ -13,7 +13,7 @@ static unsigned index_;               // Current seq. position
 // Initialize a Fibonacci relation sequence
 // such that F(0) = a, F(1) = b.
 // This function must be called before any other function.
-void fibonacci_init(const unsigned long long a, const unsigned long long b)
+extern "C" void fibonacci_init(const unsigned long long a, const unsigned long long b)
 {
 	index_ = 0;
 	current_ = a;
